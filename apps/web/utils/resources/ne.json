@@ -1,0 +1,28 @@
+{
+  "landing": {
+    "welcome": "ड्यासबोर्डमा स्वागत छ!"
+  },
+
+  "form": {
+    "form": "फर्म",
+    "newPerson": "नयाँ व्यक्ति थप्नुहोस्",
+    "name": "नाम",
+    "phoneNumber": "फोन नम्बर",
+    "location": "स्थान",
+    "submit": "पेश गर्नुहोस्",
+    "namePlaceholder": "तपाईंको नाम प्रविष्ट गर्नुहोस्",
+    "phoneNumberPlaceholder": "तपाईंको फोन नम्बर प्रविष्ट गर्नुहोस्",
+    "locationPlaceholder": "तपाईंको स्थान प्रविष्ट गर्नुहोस्",
+    "nameValidation": "नाम आवश्यक छ",
+    "phoneValidation": "फोन नम्बर १० अंकको हुनुपर्छ",
+    "locationValidation": "स्थान आवश्यक छ"
+  },
+
+  "location": {
+    "Kathmandu": "काठमाडौं",
+    "Lalitpur": "ललितपुर",
+    "Bhaktapur": "भक्तपुर",
+    "Pokhara": "पोखरा",
+    "Biratnagar": "बिराटनगर"
+  }
+}

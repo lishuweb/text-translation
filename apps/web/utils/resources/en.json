@@ -1,0 +1,28 @@
+{
+  "landing": {
+    "welcome": "Welcome to Dashboard!"
+  },
+
+  "form": {
+    "form": "Form",
+    "newPerson": "Add New Person",
+    "name": "Name",
+    "phoneNumber": "Phone Number",
+    "location": "Location",
+    "submit": "Submit",
+    "namePlaceholder": "Enter your name",
+    "phoneNumberPlaceholder": "Enter your phone number",
+    "locationPlaceholder": "Enter your location",
+    "nameValidation": "Name is required",
+    "phoneValidation": "Phone number must be 10 digits",
+    "locationValidation": "Location is required"
+  },
+
+  "location": {
+    "Kathmandu": "Kathmandu",
+    "Lalitpur": "Lalitpur",
+    "Bhaktapur": "Bhaktapur",
+    "Pokhara": "Pokhara",
+    "Biratnagar": "Biratnagar"
+  }
+}
